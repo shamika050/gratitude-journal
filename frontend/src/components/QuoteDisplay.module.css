@@ -1,0 +1,16 @@
+.quoteContainer {
+  background-color: #fffbfc;
+  border-left: 4px solid #c96b81;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(196, 107, 129, 0.08);
+}
+
+.quote {
+  font-size: 18px;
+  font-style: italic;
+  color: #5a4a4a;
+  line-height: 1.6;
+  margin: 0;
+}
